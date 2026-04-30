@@ -1,0 +1,18 @@
+{
+  "name": "fintech-banking-core",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Provider-agnostic fintech banking backend with clean architecture, encrypted payloads, webhook processing, and double-entry ledger controls.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --env-file=.env src/index.js",
+    "uat": "node --env-file=.env src/index.js",
+    "dev:token": "node scripts/dev-token.mjs",
+    "test": "node --test"
+  }
+}
